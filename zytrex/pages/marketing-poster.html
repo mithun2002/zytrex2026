@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Materials - Zytrex</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="../css/style.css" rel="stylesheet">
+    
+    <style>
+        .poster-container {
+            background: #f8f9fa;
+            padding: 40px 0;
+        }
+        
+        .poster-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            margin-bottom: 30px;
+        }
+        
+        .poster-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
+        }
+        
+        .poster-preview {
+            position: relative;
+            width: 100%;
+            height: 600px;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        .poster-content {
+            text-align: center;
+            color: white;
+            padding: 40px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .poster-title {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .poster-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .poster-features {
+            list-style: none;
+            padding: 0;
+            margin: 30px 0;
+        }
+        
+        .poster-features li {
+            font-size: 1.2rem;
+            margin: 15px 0;
+            opacity: 0.9;
+        }
+        
+        .poster-cta {
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            display: inline-block;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .poster-cta:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(40, 167, 69, 0.3);
+        }
+        
+        .poster-bg-elements {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+        
+        .poster-bg-element {
+            position: absolute;
+            opacity: 0.1;
+            color: white;
+        }
+        
+        .poster-bg-element.shield {
+            top: 10%;
+            left: 10%;
+            font-size: 8rem;
+            transform: rotate(-15deg);
+        }
+        
+        .poster-bg-element.lock {
+            top: 60%;
+            right: 15%;
+            font-size: 6rem;
+            transform: rotate(20deg);
+        }
+        
+        .poster-bg-element.server {
+            bottom: 15%;
+            left: 20%;
+            font-size: 5rem;
+            transform: rotate(-10deg);
+        }
+        
+        .poster-bg-element.cloud {
+            top: 20%;
+            right: 10%;
+            font-size: 4rem;
+            transform: rotate(15deg);
+        }
+        
+        .download-btn {
+            background: var(--gradient-primary);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 102, 204, 0.3);
+            color: white;
+        }
+        
+        .social-media-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+        
+        .social-post {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .social-post-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .social-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+        
+        .social-meta {
+            font-size: 0.9rem;
+            color: #6c757d;
+            margin-bottom: 10px;
+        }
+        
+        .social-content {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        
+        .social-actions {
+            display: flex;
+            gap: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #e9ecef;
+        }
+        
+        .social-action {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            color: #6c757d;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .social-action:hover {
+            color: var(--primary-color);
+        }
+        
+        .banner-preview {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .banner-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .banner-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        @media (max-width: 768px) {
+            .poster-title {
+                font-size: 2rem;
+            }
+            
+            .poster-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .poster-features li {
+                font-size: 1rem;
+            }
+            
+            .banner-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="fas fa-shield-alt text-primary me-2"></i>
+                <strong>Zytrex</strong>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cybersecurity-training.html">Cybersecurity Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="it-training.html">IT Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Marketing Materials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="py-5 bg-dark text-white" style="margin-top: 76px;">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-4">Marketing Materials</h1>
+            <p class="lead">Professional marketing assets for Zytrex cybersecurity and IT training</p>
+        </div>
+    </section>
+
+    <!-- Main Poster -->
+    <section class="poster-container">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Main Marketing Poster</h2>
+                <p class="lead text-muted">Eye-catching design for promotional campaigns</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="poster-card">
+                        <div class="poster-preview">
+                            <div class="poster-bg-elements">
+                                <i class="fas fa-shield-virus poster-bg-element shield"></i>
+                                <i class="fas fa-lock poster-bg-element lock"></i>
+                                <i class="fas fa-server poster-bg-element server"></i>
+                                <i class="fas fa-cloud poster-bg-element cloud"></i>
+                            </div>
+                            <div class="poster-content">
+                                <div class="poster-title">
+                                    <span class="text-primary">Zytrex</span>
+                                </div>
+                                <div class="poster-subtitle">Cybersecurity & IT Training</div>
+                                <ul class="poster-features">
+                                    <li><i class="fas fa-check-circle text-success me-2"></i>Expert-Led Training Programs</li>
+                                    <li><i class="fas fa-check-circle text-success me-2"></i>Industry-Recognized Certifications</li>
+                                    <li><i class="fas fa-check-circle text-success me-2"></i>95% Placement Success Rate</li>
+                                    <li><i class="fas fa-check-circle text-success me-2"></i>Hands-on Lab Experience</li>
+                                </ul>
+                                <button class="poster-cta">Enroll Now - Limited Seats!</button>
+                                <div class="mt-4">
+                                    <small>Visit: www.zytrex.com | Call: +1 (555) 123-4567</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-4 text-center">
+                            <h5 class="mb-3">Download Options</h5>
+                            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                                <button class="download-btn" onclick="downloadPoster('pdf')">
+                                    <i class="fas fa-file-pdf"></i> Download PDF
+                                </button>
+                                <button class="download-btn" onclick="downloadPoster('png')">
+                                    <i class="fas fa-image"></i> Download PNG
+                                </button>
+                                <button class="download-btn" onclick="downloadPoster('jpg')">
+                                    <i class="fas fa-file-image"></i> Download JPG
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Posts -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Social Media Content</h2>
+                <p class="lead text-muted">Ready-to-use posts for social media platforms</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="social-media-card">
+                        <h5 class="mb-4"><i class="fab fa-linkedin text-primary me-2"></i>LinkedIn Post</h5>
+                        <div class="social-post">
+                            <div class="social-post-header">
+                                <div class="social-avatar">Z</div>
+                                <div>
+                                    <div class="fw-bold">Zytrex</div>
+                                    <div class="text-muted small">2 hours ago</div>
+                                </div>
+                            </div>
+                            <div class="social-content">
+                                <p>Excited to announce our new Cybersecurity Fundamentals program! 
+                                Learn from industry experts and get certified in just 16 weeks. 
+                                Limited seats available - DM us to enroll! #Cybersecurity #ITTraining #Zytrex</p>
+                            </div>
+                            <div class="social-actions">
+                                <a href="#" class="social-action">
+                                    <i class="fas fa-thumbs-up"></i> Like
+                                </a>
+                                <a href="#" class="social-action">
+                                    <i class="fas fa-comment"></i> Comment
+                                </a>
+                                <a href="#" class="social-action">
+                                    <i class="fas fa-share"></i> Share
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button class="btn btn-primary btn-sm" onclick="copySocialPost('linkedin')">
+                                <i class="fas fa-copy me-2"></i>Copy Post
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="social-media-card">
+                        <h5 class="mb-4"><i class="fab fa-twitter text-info me-2"></i>Twitter Post</h5>
+                        <div class="social-post">
+                            <div class="social-post-header">
+                                <div class="social-avatar">Z</div>
+                                <div>
+                                    <div class="fw-bold">Zytrex</div>
+                                    <div class="text-muted small">@zytrex_training</div>
+                                </div>
+                            </div>
+                            <div class="social-content">
+                                <p>Ready to launch your cybersecurity career? 
+                                Our comprehensive training program covers everything from basics to advanced concepts. 
+                                95% placement rate! #Cybersecurity #Career #TechTraining</p>
+                            </div>
+                            <div class="social-actions">
+                                <a href="#" class="social-action">
+                                    <i class="fas fa-heart"></i> Like
+                                </a>
+                                <a href="#" class="social-action">
+                                    <i class="fas fa-retweet"></i> Retweet
+                                </a>
+                                <a href="#" class="social-action">
+                                    <i class="fas fa-share"></i> Share
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button class="btn btn-info btn-sm" onclick="copySocialPost('twitter')">
+                                <i class="fas fa-copy me-2"></i>Copy Post
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner Ads -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Banner Advertisements</h2>
+                <p class="lead text-muted">Professional banner designs for digital marketing</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <h5 class="mb-3">Horizontal Banner (728x90)</h5>
+                    <div class="banner-preview">
+                        <div class="banner-title">Zytrex Cybersecurity Training</div>
+                        <div class="banner-subtitle">Get Certified. Get Hired. 95% Placement Rate</div>
+                        <button class="btn btn-light">Enroll Now</button>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <h5 class="mb-3">Square Banner (300x300)</h5>
+                    <div class="banner-preview">
+                        <div class="banner-title">IT Training Programs</div>
+                        <div class="banner-subtitle">Network, Cloud, Security</div>
+                        <button class="btn btn-light">Learn More</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <button class="download-btn" onclick="downloadBanners()">
+                    <i class="fas fa-download"></i> Download All Banners
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Email Templates -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Email Templates</h2>
+                <p class="lead text-muted">Professional email templates for marketing campaigns</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card">
+                        <div class="card-body">
+                            <div style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); color: white; padding: 40px; border-radius: 10px;">
+                                <div style="text-align: center; margin-bottom: 30px;">
+                                    <h2 style="font-size: 2rem; margin-bottom: 10px;">Transform Your Career with Zytrex</h2>
+                                    <p style="opacity: 0.9;">Industry-leading cybersecurity and IT training programs</p>
+                                </div>
+                                
+                                <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; margin-bottom: 20px;">
+                                    <h3 style="color: #28a745;">Why Choose Zytrex?</h3>
+                                    <ul style="list-style: none; padding: 0;">
+                                        <li style="margin: 10px 0;"><i class="fas fa-check text-success me-2"></i> Expert instructors with real-world experience</li>
+                                        <li style="margin: 10px 0;"><i class="fas fa-check text-success me-2"></i> 95% placement success rate</li>
+                                        <li style="margin: 10px 0;"><i class="fas fa-check text-success me-2"></i> Hands-on lab training</li>
+                                        <li style="margin: 10px 0;"><i class="fas fa-check text-success me-2"></i> Industry-recognized certifications</li>
+                                    </ul>
+                                </div>
+                                
+                                <div style="text-align: center;">
+                                    <a href="#" style="background: linear-gradient(135deg, #28a745 0%, #20c997 100%); color: white; padding: 15px 40px; border-radius: 50px; text-decoration: none; font-weight: bold; display: inline-block;">
+                                        Enroll Today - Limited Seats Available!
+                                    </a>
+                                </div>
+                                
+                                <div style="text-align: center; margin-top: 30px; font-size: 0.9rem; opacity: 0.7;">
+                                    <p>Zytrex Cybersecurity & IT Training</p>
+                                    <p>www.zytrex.com | +1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            
+                            <div class="text-center mt-4">
+                                <button class="btn btn-primary" onclick="downloadEmailTemplate()">
+                                    <i class="fas fa-download me-2"></i>Download Email Template
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Zytrex. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+    
+    <script>
+        function downloadPoster(format) {
+            // Simulate download
+            const link = document.createElement('a');
+            link.download = `zytrex-poster.${format}`;
+            link.href = '#';
+            link.click();
+            
+            // Show success message
+            alert(`Downloading Zytrex poster in ${format.toUpperCase()} format...`);
+        }
+        
+        function copySocialPost(platform) {
+            let text = '';
+            if (platform === 'linkedin') {
+                text = 'Excited to announce our new Cybersecurity Fundamentals program! Learn from industry experts and get certified in just 16 weeks. Limited seats available - DM us to enroll! #Cybersecurity #ITTraining #Zytrex';
+            } else if (platform === 'twitter') {
+                text = 'Ready to launch your cybersecurity career? Our comprehensive training program covers everything from basics to advanced concepts. 95% placement rate! #Cybersecurity #Career #TechTraining';
+            }
+            
+            navigator.clipboard.writeText(text).then(() => {
+                alert('Post copied to clipboard!');
+            });
+        }
+        
+        function downloadBanners() {
+            alert('Downloading all banner advertisements...');
+        }
+        
+        function downloadEmailTemplate() {
+            alert('Downloading email template...');
+        }
+    </script>
+</body>
+</html>

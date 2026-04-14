@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Training - Zytrex</title>
+    <meta name="description" content="Comprehensive IT training programs at Zytrex. Learn networking, cloud computing, system administration, and more.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="../css/style.css" rel="stylesheet">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        .training-header {
+            background: linear-gradient(135deg, #16213e 0%, #0f3460 50%, #1a1a2e 100%);
+            padding: 100px 0 50px;
+            color: white;
+        }
+        
+        .course-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .course-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .tech-badge {
+            background: rgba(0, 102, 204, 0.1);
+            color: var(--primary-color);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: 1px solid rgba(0, 102, 204, 0.2);
+        }
+        
+        .curriculum-section {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .week-item {
+            border-left: 4px solid var(--primary-color);
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .week-item h5 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        .career-path {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .career-path:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        .career-icon {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2.5rem;
+            color: white;
+        }
+        
+        .lab-section {
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+            color: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin: 30px 0;
+        }
+        
+        .lab-feature {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .lab-feature i {
+            font-size: 2rem;
+            margin-right: 20px;
+            min-width: 50px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="fas fa-shield-alt text-primary me-2"></i>
+                <strong>Zytrex</strong>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cybersecurity-training.html">Cybersecurity Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">IT Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#placement">Placement</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="training-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8" data-aos="fade-right">
+                    <h1 class="display-4 fw-bold mb-4">IT Training Programs</h1>
+                    <p class="lead mb-4">
+                        Master the fundamentals and advanced concepts of IT infrastructure, 
+                        cloud computing, and system administration with our comprehensive training programs.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <button class="btn btn-success btn-lg" onclick="showEnrollmentModal('IT Training')">
+                            <i class="fas fa-graduation-cap me-2"></i>Enroll Now
+                        </button>
+                        <a href="#courses" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-book me-2"></i>View Courses
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-left">
+                    <div class="text-center">
+                        <i class="fas fa-server text-success display-1"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IT Courses -->
+    <section id="courses" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">IT Training Courses</h2>
+                <p class="lead text-muted">Comprehensive programs covering all aspects of IT infrastructure</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="course-card">
+                        <div class="course-icon bg-success bg-gradient">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h4>Network Engineering</h4>
+                        <p class="text-muted mb-3">Master network design, implementation, and management for modern IT infrastructure.</p>
+                        <ul class="list-unstyled mb-3">
+                            <li><i class="fas fa-check text-success me-2"></i>Network Protocols & Architecture</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Routing & Switching</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Network Security</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Wireless Networking</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Cisco</span>
+                            <span class="tech-badge">CompTIA Network+</span>
+                            <span class="tech-badge">TCP/IP</span>
+                            <span class="tech-badge">VPN</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-success">12 Weeks</span>
+                            <span class="badge bg-warning">Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="course-card">
+                        <div class="course-icon bg-info bg-gradient">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h4>Cloud Computing</h4>
+                        <p class="text-muted mb-3">Learn to design, deploy, and manage cloud infrastructure on major platforms.</p>
+                        <ul class="list-unstyled mb-3">
+                            <li><i class="fas fa-check text-success me-2"></i>Cloud Architecture Design</li>
+                            <li><i class="fas fa-check text-success me-2"></i>AWS/Azure/GCP Services</li>
+                            <li><i class="fas fa-check text-success me-2"></i>DevOps & Automation</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Cloud Security & Compliance</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span class="tech-badge">AWS</span>
+                            <span class="tech-badge">Azure</span>
+                            <span class="tech-badge">Docker</span>
+                            <span class="tech-badge">Kubernetes</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-success">16 Weeks</span>
+                            <span class="badge bg-warning">Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="course-card">
+                        <div class="course-icon bg-warning bg-gradient">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h4>System Administration</h4>
+                        <p class="text-muted mb-3">Become an expert in managing and maintaining IT systems and infrastructure.</p>
+                        <ul class="list-unstyled mb-3">
+                            <li><i class="fas fa-check text-success me-2"></i>Linux/Windows Administration</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Virtualization Technologies</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Backup & Disaster Recovery</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Performance Monitoring</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Linux</span>
+                            <span class="tech-badge">Windows Server</span>
+                            <span class="tech-badge">VMware</span>
+                            <span class="tech-badge">PowerShell</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-success">14 Weeks</span>
+                            <span class="badge bg-primary">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="course-card">
+                        <div class="course-icon bg-primary bg-gradient">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4>Database Management</h4>
+                        <p class="text-muted mb-3">Learn to design, implement, and manage database systems for optimal performance.</p>
+                        <ul class="list-unstyled mb-3">
+                            <li><i class="fas fa-check text-success me-2"></i>SQL & NoSQL Databases</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Database Design & Optimization</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Backup & Recovery Strategies</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Database Security</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span class="tech-badge">MySQL</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                            <span class="tech-badge">MongoDB</span>
+                            <span class="tech-badge">Oracle</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-success">10 Weeks</span>
+                            <span class="badge bg-primary">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hands-on Labs -->
+    <section class="lab-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Hands-on Lab Experience</h2>
+                <p class="lead">Practical training with real-world scenarios and industry-standard tools</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6" data-aos="fade-right">
+                    <div class="lab-feature">
+                        <i class="fas fa-laptop-code"></i>
+                        <div>
+                            <h5>Virtual Lab Environment</h5>
+                            <p>Access to fully configured virtual labs for hands-on practice</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-left">
+                    <div class="lab-feature">
+                        <i class="fas fa-project-diagram"></i>
+                        <div>
+                            <h5>Real-world Projects</h5>
+                            <p>Work on actual IT scenarios and case studies</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-right">
+                    <div class="lab-feature">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <h5>Expert Guidance</h5>
+                            <p>One-on-one mentoring from industry professionals</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-left">
+                    <div class="lab-feature">
+                        <i class="fas fa-certificate"></i>
+                        <div>
+                            <h5>Certification Prep</h5>
+                            <p>Comprehensive preparation for industry certifications</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Details -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Sample Curriculum</h2>
+                <p class="lead text-muted">What you'll learn in our IT training programs</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="curriculum-section">
+                        <h4 class="mb-4">Network Engineering Track</h4>
+                        <div class="week-item">
+                            <h5>Week 1-2: Networking Fundamentals</h5>
+                            <p>OSI model, TCP/IP protocols, basic network concepts</p>
+                        </div>
+                        <div class="week-item">
+                            <h5>Week 3-4: Routing & Switching</h5>
+                            <p>Cisco IOS, VLANs, routing protocols, switch configuration</p>
+                        </div>
+                        <div class="week-item">
+                            <h5>Week 5-6: Network Security</h5>
+                            <p>Firewalls, VPNs, intrusion detection, security policies</p>
+                        </div>
+                        <div class="week-item">
+                            <h5>Week 7-8: Wireless Networking</h5>
+                            <p>WiFi standards, security, troubleshooting, enterprise wireless</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="curriculum-section">
+                        <h4 class="mb-4">Cloud Computing Track</h4>
+                        <div class="week-item">
+                            <h5>Week 1-3: Cloud Foundations</h5>
+                            <p>Cloud models, service types, major cloud providers overview</p>
+                        </div>
+                        <div class="week-item">
+                            <h5>Week 4-6: Cloud Architecture</h5>
+                            <p>Design patterns, scalability, high availability, cost optimization</p>
+                        </div>
+                        <div class="week-item">
+                            <h5>Week 7-10: DevOps & Automation</h5>
+                            <p>CI/CD pipelines, infrastructure as code, containerization</p>
+                        </div>
+                        <div class="week-item">
+                            <h5>Week 11-12: Cloud Security</h5>
+                            <p>Identity management, compliance, monitoring, incident response</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Paths -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Career Paths</h2>
+                <p class="lead text-muted">Where your IT training can take you</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up">
+                    <div class="career-path">
+                        <div class="career-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h5>Network Engineer</h5>
+                        <p class="text-muted">Design and maintain network infrastructure</p>
+                        <p class="fw-bold">$70K - $120K</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="career-path">
+                        <div class="career-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h5>Cloud Architect</h5>
+                        <p class="text-muted">Design cloud solutions and architectures</p>
+                        <p class="fw-bold">$90K - $150K</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="career-path">
+                        <div class="career-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h5>System Administrator</h5>
+                        <p class="text-muted">Manage IT systems and infrastructure</p>
+                        <p class="fw-bold">$60K - $100K</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="career-path">
+                        <div class="career-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h5>Database Administrator</h5>
+                        <p class="text-muted">Manage and optimize database systems</p>
+                        <p class="fw-bold">$75K - $130K</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Industry Certifications</h2>
+                <p class="lead text-muted">Validate your skills with globally recognized credentials</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up">
+                    <div class="certification-card">
+                        <div class="certification-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h5>CompTIA Network+</h5>
+                        <p class="text-muted">Foundational networking certification</p>
+                        <button class="btn btn-success btn-sm">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="certification-card">
+                        <div class="certification-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h5>AWS Solutions Architect</h5>
+                        <p class="text-muted">Cloud architecture certification</p>
+                        <button class="btn btn-success btn-sm">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="certification-card">
+                        <div class="certification-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h5>Microsoft Azure Admin</h5>
+                        <p class="text-muted">Azure administration certification</p>
+                        <button class="btn btn-success btn-sm">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="certification-card">
+                        <div class="certification-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h5>Oracle DBA</h5>
+                        <p class="text-muted">Database administration certification</p>
+                        <button class="btn btn-success btn-sm">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-success text-white">
+        <div class="container text-center">
+            <div class="row">
+                <div class="col-lg-8 mx-auto" data-aos="fade-up">
+                    <h2 class="display-5 fw-bold mb-4">Ready to Launch Your IT Career?</h2>
+                    <p class="lead mb-4">
+                        Join our comprehensive IT training programs and gain the skills employers are looking for.
+                    </p>
+                    <div class="d-flex gap-3 justify-content-center flex-wrap">
+                        <button class="btn btn-light btn-lg" onclick="showEnrollmentModal('IT Training')">
+                            <i class="fas fa-rocket me-2"></i>Start Learning Today
+                        </button>
+                        <a href="../index.html#contact" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-phone me-2"></i>Talk to an Advisor
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Zytrex. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/main.js"></script>
+    
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+        
+        // Enrollment modal function
+        function showEnrollmentModal(courseName) {
+            const modal = document.createElement('div');
+            modal.className = 'modal fade';
+            modal.innerHTML = `
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header bg-success text-white">
+                            <h5 class="modal-title">Enroll in ${courseName}</h5>
+                            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <form id="enrollmentForm">
+                                <div class="mb-3">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Phone</label>
+                                    <input type="tel" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Experience Level</label>
+                                    <select class="form-control" required>
+                                        <option value="">Select Level</option>
+                                        <option value="beginner">Beginner</option>
+                                        <option value="intermediate">Intermediate</option>
+                                        <option value="advanced">Advanced</option>
+                                    </select>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                            <button type="button" class="btn btn-success" onclick="submitEnrollment('${courseName}')">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            document.body.appendChild(modal);
+            const bsModal = new bootstrap.Modal(modal);
+            bsModal.show();
+            
+            modal.addEventListener('hidden.bs.modal', function() {
+                document.body.removeChild(modal);
+            });
+        }
+        
+        function submitEnrollment(courseName) {
+            const form = document.getElementById('enrollmentForm');
+            const submitBtn = event.target;
+            const originalText = submitBtn.innerHTML;
+            
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return;
+            }
+            
+            submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span> Processing...';
+            submitBtn.disabled = true;
+            
+            setTimeout(function() {
+                submitBtn.innerHTML = '<i class="fas fa-check me-2"></i>Enrolled Successfully!';
+                submitBtn.classList.remove('btn-success');
+                submitBtn.classList.add('btn-primary');
+                
+                setTimeout(function() {
+                    bootstrap.Modal.getInstance(submitBtn.closest('.modal')).hide();
+                }, 2000);
+            }, 2000);
+        }
+    </script>
+</body>
+</html>

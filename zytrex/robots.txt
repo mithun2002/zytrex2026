@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://zytrex.vercel.app/sitemap.xml
+
+# Allow all important pages
+Allow: /pages/
+Allow: /css/
+Allow: /js/
+Allow: /images/
+
+# Block unnecessary files
+Disallow: /deploy-vercel.bat
+Disallow: /vercel-deploy.md
+Disallow: /*.log
+Disallow: /temp/
+Disallow: /cache/
+
+# Crawl delay for better server performance
+Crawl-delay: 1

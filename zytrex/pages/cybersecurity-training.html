@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybersecurity Training - Zytrex</title>
+    <meta name="description" content="Comprehensive cybersecurity training programs at Zytrex. Learn from industry experts and get certified.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="../css/style.css" rel="stylesheet">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        .training-header {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            padding: 100px 0 50px;
+            color: white;
+        }
+        
+        .module-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .module-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .module-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--primary-color);
+            transform: translateX(-50%);
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 50px;
+        }
+        
+        .timeline-content {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            width: calc(50% - 40px);
+        }
+        
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-left: auto;
+            margin-right: 0;
+        }
+        
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-left: 0;
+            margin-right: auto;
+        }
+        
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            top: 20px;
+            width: 20px;
+            height: 20px;
+            background: var(--primary-color);
+            border-radius: 50%;
+            transform: translateX(-50%);
+            border: 4px solid white;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        
+        .skill-progress {
+            height: 10px;
+            background: #e9ecef;
+            border-radius: 5px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+        
+        .skill-bar {
+            height: 100%;
+            background: var(--gradient-primary);
+            border-radius: 5px;
+            transition: width 2s ease;
+        }
+        
+        .certification-card {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .certification-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        .certification-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2rem;
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 30px;
+            }
+            
+            .timeline-content {
+                width: calc(100% - 80px);
+                margin-left: 60px !important;
+            }
+            
+            .timeline-dot {
+                left: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="fas fa-shield-alt text-primary me-2"></i>
+                <strong>Zytrex</strong>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Cybersecurity Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="it-training.html">IT Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#placement">Placement</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="training-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8" data-aos="fade-right">
+                    <h1 class="display-4 fw-bold mb-4">Cybersecurity Awareness Training</h1>
+                    <p class="lead mb-4">
+                        Build essential cybersecurity awareness skills to protect yourself and your organization. 
+                        Learn fundamental security practices, threat recognition, and prevention strategies.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <button class="btn btn-primary btn-lg" onclick="showEnrollmentModal('Cybersecurity Training')">
+                            <i class="fas fa-graduation-cap me-2"></i>Enroll Now
+                        </button>
+                        <a href="#curriculum" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-book me-2"></i>View Curriculum
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-left">
+                    <div class="text-center">
+                        <i class="fas fa-shield-virus text-primary display-1"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Modules -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Training Modules</h2>
+                <p class="lead text-muted">Comprehensive curriculum covering all aspects of cybersecurity</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="module-card">
+                        <div class="module-icon bg-primary bg-gradient">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>Module 1: Security Awareness Basics</h4>
+                        <p class="text-muted mb-3">Learn fundamental cybersecurity awareness practices for everyday protection.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Password Security Best Practices</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Phishing Email Recognition</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Safe Internet Browsing</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Personal Data Protection</li>
+                        </ul>
+                        <div class="mt-3">
+                            <span class="badge bg-primary">3 Weeks</span>
+                            <span class="badge bg-success">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="module-card">
+                        <div class="module-icon bg-success bg-gradient">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <h4>Module 2: Threat Awareness</h4>
+                        <p class="text-muted mb-3">Recognize and respond to common cybersecurity threats and attacks.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Malware & Ransomware Detection</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Social Engineering Tactics</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Safe Social Media Practices</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Mobile Device Security</li>
+                        </ul>
+                        <div class="mt-3">
+                            <span class="badge bg-primary">3 Weeks</span>
+                            <span class="badge bg-success">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="module-card">
+                        <div class="module-icon bg-warning bg-gradient">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h4>Module 3: Data Protection</h4>
+                        <p class="text-muted mb-3">Learn how to protect sensitive data and maintain privacy in digital environments.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Data Encryption Basics</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Secure File Storage</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Backup & Recovery Strategies</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Privacy Best Practices</li>
+                        </ul>
+                        <div class="mt-3">
+                            <span class="badge bg-primary">3 Weeks</span>
+                            <span class="badge bg-success">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="module-card">
+                        <div class="module-icon bg-info bg-gradient">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h4>Module 4: Workplace Security</h4>
+                        <p class="text-muted mb-3">Implement security best practices in professional and workplace environments.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Office Network Security</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Remote Work Security</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Incident Reporting Procedures</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Security Policy Compliance</li>
+                        </ul>
+                        <div class="mt-3">
+                            <span class="badge bg-primary">3 Weeks</span>
+                            <span class="badge bg-success">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Path Timeline -->
+    <section id="curriculum" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Learning Path</h2>
+                <p class="lead text-muted">Your journey to becoming a cybersecurity expert</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h5>Week 1-2: Foundation</h5>
+                        <p>Introduction to cybersecurity concepts, threat landscape, and basic security principles.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h5>Week 3-4: Core Skills</h5>
+                        <p>Network security fundamentals, cryptography, and security tools & technologies.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h5>Week 5-8: Advanced Topics</h5>
+                        <p>Penetration testing, incident response, and advanced threat detection.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h5>Week 9-12: Specialization</h5>
+                        <p>Cloud security, IoT security, and emerging technologies.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h5>Week 13-16: Capstone Project</h5>
+                        <p>Real-world security assessment project and certification preparation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Development -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Skills You'll Learn</h2>
+                <p class="lead text-muted">Industry-relevant cybersecurity competencies</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="module-card">
+                        <h5>Technical Skills</h5>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Penetration Testing</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 0%" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Network Security</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 0%" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Incident Response</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 0%" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Cloud Security</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 0%" data-width="88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="module-card">
+                        <h5>Soft Skills</h5>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Risk Assessment</span>
+                                <span>92%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 0%" data-width="92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Security Auditing</span>
+                                <span>87%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 0%" data-width="87%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Compliance Management</span>
+                                <span>83%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 0%" data-width="83%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Security Reporting</span>
+                                <span>89%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 0%" data-width="89%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Industry Certifications</h2>
+                <p class="lead text-muted">Get certified with globally recognized credentials</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up">
+                    <div class="certification-card">
+                        <div class="certification-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h5>CompTIA Security+</h5>
+                        <p class="text-muted">Foundation-level cybersecurity certification</p>
+                        <button class="btn btn-primary btn-sm">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="certification-card">
+                        <div class="certification-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h5>CISSP</h5>
+                        <p class="text-muted">Advanced security management certification</p>
+                        <button class="btn btn-primary btn-sm">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="certification-card">
+                        <div class="certification-icon">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <h5>CEH</h5>
+                        <p class="text-muted">Certified Ethical Hacker credential</p>
+                        <button class="btn btn-primary btn-sm">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="certification-card">
+                        <div class="certification-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h5>CCSP</h5>
+                        <p class="text-muted">Cloud security professional certification</p>
+                        <button class="btn btn-primary btn-sm">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container text-center">
+            <div class="row">
+                <div class="col-lg-8 mx-auto" data-aos="fade-up">
+                    <h2 class="display-5 fw-bold mb-4">Ready to Start Your Cybersecurity Journey?</h2>
+                    <p class="lead mb-4">
+                        Join thousands of professionals who have transformed their careers with Zytrex training.
+                    </p>
+                    <div class="d-flex gap-3 justify-content-center flex-wrap">
+                        <button class="btn btn-light btn-lg" onclick="showEnrollmentModal('Cybersecurity Training')">
+                            <i class="fas fa-rocket me-2"></i>Start Learning Today
+                        </button>
+                        <a href="../index.html#contact" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-phone me-2"></i>Talk to an Advisor
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Zytrex. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/main.js"></script>
+    
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+        
+        // Animate skill bars when in viewport
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px'
+        };
+        
+        const skillObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const skillBars = entry.target.querySelectorAll('.skill-bar');
+                    skillBars.forEach(bar => {
+                        const width = bar.getAttribute('data-width');
+                        setTimeout(() => {
+                            bar.style.width = width;
+                        }, 200);
+                    });
+                    skillObserver.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('.module-card').forEach(card => {
+            skillObserver.observe(card);
+        });
+        
+        // Enrollment modal function
+        function showEnrollmentModal(courseName) {
+            const modal = document.createElement('div');
+            modal.className = 'modal fade';
+            modal.innerHTML = `
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header bg-primary text-white">
+                            <h5 class="modal-title">Enroll in ${courseName}</h5>
+                            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <form id="enrollmentForm">
+                                <div class="mb-3">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Phone</label>
+                                    <input type="tel" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Experience Level</label>
+                                    <select class="form-control" required>
+                                        <option value="">Select Level</option>
+                                        <option value="beginner">Beginner</option>
+                                        <option value="intermediate">Intermediate</option>
+                                        <option value="advanced">Advanced</option>
+                                    </select>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                            <button type="button" class="btn btn-primary" onclick="submitEnrollment('${courseName}')">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            document.body.appendChild(modal);
+            const bsModal = new bootstrap.Modal(modal);
+            bsModal.show();
+            
+            modal.addEventListener('hidden.bs.modal', function() {
+                document.body.removeChild(modal);
+            });
+        }
+        
+        function submitEnrollment(courseName) {
+            const form = document.getElementById('enrollmentForm');
+            const submitBtn = event.target;
+            const originalText = submitBtn.innerHTML;
+            
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return;
+            }
+            
+            submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span> Processing...';
+            submitBtn.disabled = true;
+            
+            setTimeout(function() {
+                submitBtn.innerHTML = '<i class="fas fa-check me-2"></i>Enrolled Successfully!';
+                submitBtn.classList.remove('btn-primary');
+                submitBtn.classList.add('btn-success');
+                
+                setTimeout(function() {
+                    bootstrap.Modal.getInstance(submitBtn.closest('.modal')).hide();
+                }, 2000);
+            }, 2000);
+        }
+    </script>
+</body>
+</html>

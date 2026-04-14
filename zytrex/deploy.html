@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Launch Zytrex - Deployment Guide</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet">
+    
+    <style>
+        .deploy-section {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: white;
+            padding: 60px 0;
+        }
+        
+        .deploy-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .status-indicator {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 8px;
+        }
+        
+        .status-ready { background: #28a745; }
+        .status-pending { background: #ffc107; }
+        .status-error { background: #dc3545; }
+        
+        .checklist-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            margin-bottom: 10px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .checklist-item i {
+            font-size: 1.5rem;
+            margin-right: 15px;
+            color: var(--primary-color);
+        }
+        
+        .code-block {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            margin: 20px 0;
+            overflow-x: auto;
+        }
+        
+        .launch-btn {
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            display: inline-block;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .launch-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(40, 167, 69, 0.3);
+            color: white;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .feature-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+        
+        .feature-item i {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: #28a745;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-shield-alt text-primary me-2"></i>
+                <strong>Zytrex</strong>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/cybersecurity-training.html">Cybersecurity Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/it-training.html">IT Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/marketing-poster.html">Marketing Materials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Launch</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Deploy Section -->
+    <section class="deploy-section" style="margin-top: 76px;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="display-4 fw-bold">Launch Zytrex Website</h1>
+                <p class="lead">Ready to deploy your cybersecurity training company website</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="deploy-card text-dark">
+                        <h3 class="mb-4"><i class="fas fa-rocket text-primary me-2"></i>Deployment Checklist</h3>
+                        
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle text-success"></i>
+                            <div>
+                                <h5>Website Structure</h5>
+                                <p class="mb-0">All files and folders are properly organized</p>
+                            </div>
+                        </div>
+                        
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle text-success"></i>
+                            <div>
+                                <h5>Responsive Design</h5>
+                                <p class="mb-0">Mobile-friendly layout implemented</p>
+                            </div>
+                        </div>
+                        
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle text-success"></i>
+                            <div>
+                                <h5>SEO Optimization</h5>
+                                <p class="mb-0">Meta tags and descriptions added</p>
+                            </div>
+                        </div>
+                        
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle text-success"></i>
+                            <div>
+                                <h5>Performance</h5>
+                                <p class="mb-0">Optimized images and minified CSS/JS</p>
+                            </div>
+                        </div>
+                        
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle text-success"></i>
+                            <div>
+                                <h5>Security</h5>
+                                <p class="mb-0">HTTPS ready and secure practices implemented</p>
+                            </div>
+                        </div>
+                        
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle text-success"></i>
+                            <div>
+                                <h5>Content</h5>
+                                <p class="mb-0">All training pages and marketing materials ready</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deployment Options -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Deployment Options</h2>
+                <p class="lead text-muted">Choose the best hosting solution for your needs</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="deploy-card">
+                        <h4><i class="fas fa-globe text-primary me-2"></i>Shared Hosting</h4>
+                        <p class="text-muted">Perfect for startups and small businesses</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Easy setup</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Low cost</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Maintenance included</li>
+                            <li><i class="fas fa-times text-danger me-2"></i>Limited resources</li>
+                        </ul>
+                        <button class="btn btn-primary w-100" onclick="showDeployGuide('shared')">View Guide</button>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="deploy-card">
+                        <h4><i class="fas fa-server text-success me-2"></i>VPS Hosting</h4>
+                        <p class="text-muted">More control and resources for growing businesses</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Full control</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Scalable</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Better performance</li>
+                            <li><i class="fas fa-times text-danger me-2"></i>Requires technical skills</li>
+                        </ul>
+                        <button class="btn btn-success w-100" onclick="showDeployGuide('vps')">View Guide</button>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="deploy-card">
+                        <h4><i class="fas fa-cloud text-info me-2"></i>Cloud Hosting</h4>
+                        <p class="text-muted">Enterprise-grade solution with maximum flexibility</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>High availability</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Auto-scaling</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Global CDN</li>
+                            <li><i class="fas fa-times text-danger me-2"></i>Higher cost</li>
+                        </ul>
+                        <button class="btn btn-info w-100" onclick="showDeployGuide('cloud')">View Guide</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Deploy -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Quick Deploy with XAMPP</h2>
+                <p class="lead text-muted">Launch immediately using your local XAMPP server</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="deploy-card">
+                        <h4 class="mb-4"><i class="fas fa-bolt text-warning me-2"></i>Instant Launch Steps</h4>
+                        
+                        <div class="step-item mb-4">
+                            <div class="d-flex align-items-start">
+                                <div class="step-number bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px;">1</div>
+                                <div>
+                                    <h5>Copy Files to XAMPP</h5>
+                                    <p class="text-muted">Copy the entire zytrex folder to C:\xampp\htdocs\</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="step-item mb-4">
+                            <div class="d-flex align-items-start">
+                                <div class="step-number bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px;">2</div>
+                                <div>
+                                    <h5>Start Apache Server</h5>
+                                    <p class="text-muted">Open XAMPP Control Panel and start the Apache service</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="step-item mb-4">
+                            <div class="d-flex align-items-start">
+                                <div class="step-number bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px;">3</div>
+                                <div>
+                                    <h5>Access Website</h5>
+                                    <p class="text-muted">Open browser and navigate to: http://localhost/zytrex</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="alert alert-success">
+                            <i class="fas fa-check-circle me-2"></i>
+                            <strong>Ready to Launch!</strong> Your Zytrex website is now live and accessible.
+                        </div>
+                        
+                        <div class="text-center">
+                            <a href="http://localhost/zytrex" target="_blank" class="launch-btn">
+                                <i class="fas fa-rocket me-2"></i>Launch Website Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Website Features</h2>
+                <p class="lead text-white-50">Everything you need to run your cybersecurity training business</p>
+            </div>
+            
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h5>Cybersecurity Training</h5>
+                    <p>Comprehensive training modules and curriculum</p>
+                </div>
+                
+                <div class="feature-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h5>IT Courses</h5>
+                    <p>Network, cloud, and system administration training</p>
+                </div>
+                
+                <div class="feature-item">
+                    <i class="fas fa-briefcase"></i>
+                    <h5>Placement Support</h5>
+                    <p>Career services and job placement assistance</p>
+                </div>
+                
+                <div class="feature-item">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h5>Responsive Design</h5>
+                    <p>Mobile-friendly layout for all devices</p>
+                </div>
+                
+                <div class="feature-item">
+                    <i class="fas fa-chart-line"></i>
+                    <h5>SEO Optimized</h5>
+                    <p>Built for search engine visibility</p>
+                </div>
+                
+                <div class="feature-item">
+                    <i class="fas fa-envelope"></i>
+                    <h5>Contact Forms</h5>
+                    <p>Lead generation and inquiry management</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Zytrex. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    
+    <script>
+        function showDeployGuide(type) {
+            let title = '';
+            let content = '';
+            
+            switch(type) {
+                case 'shared':
+                    title = 'Shared Hosting Guide';
+                    content = `
+                        <h5>Recommended Providers:</h5>
+                        <ul>
+                            <li>Bluehost</li>
+                            <li>HostGator</li>
+                            <li>SiteGround</li>
+                        </ul>
+                        <h5>Steps:</h5>
+                        <ol>
+                            <li>Sign up for a hosting plan</li>
+                            <li>Upload files via FTP or cPanel</li>
+                            <li>Configure domain name</li>
+                            <li>Test website functionality</li>
+                        </ol>
+                    `;
+                    break;
+                case 'vps':
+                    title = 'VPS Hosting Guide';
+                    content = `
+                        <h5>Recommended Providers:</h5>
+                        <ul>
+                            <li>DigitalOcean</li>
+                            <li>Vultr</li>
+                            <li>Linode</li>
+                        </ul>
+                        <h5>Steps:</h5>
+                        <ol>
+                            <li>Create VPS instance</li>
+                            <li>Install LAMP/LEMP stack</li>
+                            <li>Upload files via SFTP</li>
+                            <li>Configure virtual host</li>
+                        </ol>
+                    `;
+                    break;
+                case 'cloud':
+                    title = 'Cloud Hosting Guide';
+                    content = `
+                        <h5>Recommended Providers:</h5>
+                        <ul>
+                            <li>AWS</li>
+                            <li>Google Cloud</li>
+                            <li>Azure</li>
+                        </ul>
+                        <h5>Steps:</h5>
+                        <ol>
+                            <li>Create cloud account</li>
+                            <li>Deploy to cloud hosting service</li>
+                            <li>Configure domain and SSL</li>
+                            <li>Set up CDN and caching</li>
+                        </ol>
+                    `;
+                    break;
+            }
+            
+            // Show modal with guide
+            alert(`${title}\n\n${content}`);
+        }
+        
+        // Check if website is accessible
+        function checkWebsiteStatus() {
+            fetch('http://localhost/zytrex')
+                .then(response => {
+                    if (response.ok) {
+                        console.log('Website is accessible!');
+                    }
+                })
+                .catch(error => {
+                    console.log('Website not yet accessible. Please start XAMPP Apache server.');
+                });
+        }
+        
+        // Auto-check status
+        setTimeout(checkWebsiteStatus, 1000);
+    </script>
+</body>
+</html>

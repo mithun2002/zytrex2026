@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Programming Training - Zytrex</title>
+    <meta name="description" content="Comprehensive Java programming training at Zytrex. Learn from basics to advanced Java development.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="../css/style.css" rel="stylesheet">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        .training-header {
+            background: linear-gradient(135deg, #f89820 0%, #ea2e2c 50%, #c23321 100%);
+            padding: 100px 0 50px;
+            color: white;
+        }
+        
+        .module-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .module-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .module-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .java-icon {
+            background: linear-gradient(135deg, #f89820 0%, #ea2e2c 100%);
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .tech-badge {
+            background: rgba(248, 152, 32, 0.1);
+            color: #f89820;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: 1px solid rgba(248, 152, 32, 0.2);
+        }
+        
+        .code-example {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            margin: 20px 0;
+            overflow-x: auto;
+        }
+        
+        .project-card {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        .career-path {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .career-path:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .career-icon {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #f89820 0%, #ea2e2c 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2.5rem;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="fas fa-shield-alt text-primary me-2"></i>
+                <strong>Zytrex</strong>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cybersecurity-training.html">Cybersecurity Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Java Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="python-training.html">Python Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="linux-training.html">Linux Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ai-training.html">AI Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="training-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8" data-aos="fade-right">
+                    <h1 class="display-4 fw-bold mb-4">Java Programming Training</h1>
+                    <p class="lead mb-4">
+                        Master Java programming from fundamentals to advanced concepts. 
+                        Build enterprise applications and launch your career as a Java developer.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <button class="btn btn-light btn-lg" onclick="showEnrollmentModal('Java Training')">
+                            <i class="fas fa-graduation-cap me-2"></i>Enroll Now
+                        </button>
+                        <a href="#curriculum" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-book me-2"></i>View Curriculum
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-left">
+                    <div class="text-center">
+                        <i class="fab fa-java text-white display-1"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Java Modules -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Java Training Modules</h2>
+                <p class="lead text-muted">Comprehensive curriculum covering all aspects of Java programming</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="module-card">
+                        <div class="module-icon java-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4>Module 1: Java Fundamentals</h4>
+                        <p class="text-muted mb-3">Build a strong foundation in Java programming basics and object-oriented concepts.</p>
+                        <ul class="list-unstyled mb-3">
+                            <li><i class="fas fa-check text-success me-2"></i>Java Syntax & Data Types</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Control Flow & Loops</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Object-Oriented Programming</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Exception Handling</li>
+                        </ul>
+                        <div class="code-example">
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, Java!");
+    }
+}
+                        </div>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Java SE</span>
+                            <span class="tech-badge">OOP</span>
+                            <span class="tech-badge">JDK</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-warning text-dark">4 Weeks</span>
+                            <span class="badge bg-success">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="module-card">
+                        <div class="module-icon java-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4>Module 2: Advanced Java</h4>
+                        <p class="text-muted mb-3">Master advanced Java concepts including collections, generics, and file handling.</p>
+                        <ul class="list-unstyled mb-3">
+                            <li><i class="fas fa-check text-success me-2"></i>Collections Framework</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Generics & Type Safety</li>
+                            <li><i class="fas fa-check text-success me-2"></i>File I/O & Streams</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Multithreading</li>
+                        </ul>
+                        <div class="code-example">
+List<String> names = new ArrayList<>();
+names.add("Java");
+names.add("Developer");
+                        </div>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Collections</span>
+                            <span class="tech-badge">Generics</span>
+                            <span class="tech-badge">Threads</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-warning text-dark">4 Weeks</span>
+                            <span class="badge bg-info">Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="module-card">
+                        <div class="module-icon java-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h4>Module 3: Web Development with Java</h4>
+                        <p class="text-muted mb-3">Build dynamic web applications using Java web technologies and frameworks.</p>
+                        <ul class="list-unstyled mb-3">
+                            <li><i class="fas fa-check text-success me-2"></i>Servlets & JSP</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Spring Framework</li>
+                            <li><i class="fas fa-check text-success me-2"></i>RESTful APIs</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Database Connectivity</li>
+                        </ul>
+                        <div class="code-example">
+@RestController
+public class ApiController {
+    @GetMapping("/users")
+    public List<User> getUsers() {
+        return userService.getAllUsers();
+    }
+}
+                        </div>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Spring Boot</span>
+                            <span class="tech-badge">REST API</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-warning text-dark">6 Weeks</span>
+                            <span class="badge bg-info">Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="module-card">
+                        <div class="module-icon java-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h4>Module 4: Enterprise Java</h4>
+                        <p class="text-muted mb-3">Learn enterprise-level Java development with advanced frameworks and patterns.</p>
+                        <ul class="list-unstyled mb-3">
+                            <li><i class="fas fa-check text-success me-2"></i>Spring Boot & Microservices</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Hibernate & JPA</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Design Patterns</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Testing & DevOps</li>
+                        </ul>
+                        <div class="code-example">
+@SpringBootApplication
+public class Application {
+    public static void main(String[] args) {
+        SpringApplication.run(Application.class, args);
+    }
+}
+                        </div>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Microservices</span>
+                            <span class="tech-badge">Hibernate</span>
+                            <span class="tech-badge">JUnit</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-warning text-dark">6 Weeks</span>
+                            <span class="badge bg-danger">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Hands-on Projects</h2>
+                <p class="lead text-muted">Build real-world applications to master Java programming</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="project-card">
+                        <h4><i class="fas fa-shopping-cart text-warning me-2"></i>E-commerce Platform</h4>
+                        <p class="text-muted">Build a complete e-commerce system with user authentication, product catalog, and payment processing.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Spring Boot Backend</li>
+                            <li><i class="fas fa-check text-success me-2"></i>REST API Development</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Database Integration</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Security Implementation</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="project-card">
+                        <h4><i class="fas fa-users text-warning me-2"></i>Employee Management System</h4>
+                        <p class="text-muted">Create an enterprise application for managing employee data, payroll, and reporting.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>CRUD Operations</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Data Validation</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Report Generation</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Role-based Access</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="project-card">
+                        <h4><i class="fas fa-comments text-warning me-2"></i>Chat Application</h4>
+                        <p class="text-muted">Develop a real-time chat application with WebSocket communication and message persistence.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>WebSocket Integration</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Real-time Communication</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Message History</li>
+                            <li><i class="fas fa-check text-success me-2"></i>User Authentication</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="project-card">
+                        <h4><i class="fas fa-chart-bar text-warning me-2"></i>Analytics Dashboard</h4>
+                        <p class="text-muted">Build a data analytics dashboard with visualization and reporting capabilities.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Data Processing</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Chart Integration</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Export Functionality</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Real-time Updates</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Paths -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Career Paths</h2>
+                <p class="lead text-muted">Where your Java skills can take you</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up">
+                    <div class="career-path">
+                        <div class="career-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h5>Java Developer</h5>
+                        <p class="text-muted">Build enterprise applications and software solutions</p>
+                        <p class="fw-bold">$70K - $120K</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="career-path">
+                        <div class="career-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h5>Backend Engineer</h5>
+                        <p class="text-muted">Develop server-side applications and APIs</p>
+                        <p class="fw-bold">$80K - $140K</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="career-path">
+                        <div class="career-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h5>Full Stack Developer</h5>
+                        <p class="text-muted">Work on both frontend and backend development</p>
+                        <p class="fw-bold">$85K - $150K</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="career-path">
+                        <div class="career-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <h5>Solutions Architect</h5>
+                        <p class="text-muted">Design and implement software architecture</p>
+                        <p class="fw-bold">$100K - $180K</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-warning text-dark">
+        <div class="container text-center">
+            <div class="row">
+                <div class="col-lg-8 mx-auto" data-aos="fade-up">
+                    <h2 class="display-5 fw-bold mb-4">Start Your Java Programming Journey!</h2>
+                    <p class="lead mb-4">
+                        Join our comprehensive Java training program and become a proficient Java developer.
+                    </p>
+                    <div class="d-flex gap-3 justify-content-center flex-wrap">
+                        <button class="btn btn-dark btn-lg" onclick="showEnrollmentModal('Java Training')">
+                            <i class="fas fa-rocket me-2"></i>Start Learning Today
+                        </button>
+                        <a href="../index.html#contact" class="btn btn-outline-dark btn-lg">
+                            <i class="fas fa-phone me-2"></i>Talk to an Advisor
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Zytrex. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/main.js"></script>
+    
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+        
+        // Enrollment modal function
+        function showEnrollmentModal(courseName) {
+            const modal = document.createElement('div');
+            modal.className = 'modal fade';
+            modal.innerHTML = `
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header bg-warning text-dark">
+                            <h5 class="modal-title">Enroll in ${courseName}</h5>
+                            <button type="button" class="btn-close btn-close-dark" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <form id="enrollmentForm">
+                                <div class="mb-3">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Phone</label>
+                                    <input type="tel" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Experience Level</label>
+                                    <select class="form-control" required>
+                                        <option value="">Select Level</option>
+                                        <option value="beginner">Beginner</option>
+                                        <option value="intermediate">Intermediate</option>
+                                        <option value="advanced">Advanced</option>
+                                    </select>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                            <button type="button" class="btn btn-warning text-dark" onclick="submitEnrollment('${courseName}')">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            document.body.appendChild(modal);
+            const bsModal = new bootstrap.Modal(modal);
+            bsModal.show();
+            
+            modal.addEventListener('hidden.bs.modal', function() {
+                document.body.removeChild(modal);
+            });
+        }
+        
+        function submitEnrollment(courseName) {
+            const form = document.getElementById('enrollmentForm');
+            const submitBtn = event.target;
+            const originalText = submitBtn.innerHTML;
+            
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return;
+            }
+            
+            submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span> Processing...';
+            submitBtn.disabled = true;
+            
+            setTimeout(function() {
+                submitBtn.innerHTML = '<i class="fas fa-check me-2"></i>Enrolled Successfully!';
+                submitBtn.classList.remove('btn-warning', 'text-dark');
+                submitBtn.classList.add('btn-success');
+                
+                setTimeout(function() {
+                    bootstrap.Modal.getInstance(submitBtn.closest('.modal')).hide();
+                }, 2000);
+            }, 2000);
+        }
+    </script>
+</body>
+</html>

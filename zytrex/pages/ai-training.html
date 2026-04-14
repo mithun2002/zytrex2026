@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artificial Intelligence Training - Zytrex</title>
+    <meta name="description" content="Comprehensive Artificial Intelligence training at Zytrex. Learn machine learning, deep learning, and AI applications.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="../css/style.css" rel="stylesheet">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        .training-header {
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #ec4899 100%);
+            padding: 100px 0 50px;
+            color: white;
+        }
+        
+        .module-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .module-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .module-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .ai-icon {
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .tech-badge {
+            background: rgba(99, 102, 241, 0.1);
+            color: #6366f1;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+        }
+        
+        .code-example {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            margin: 20px 0;
+            overflow-x: auto;
+        }
+        
+        .project-card {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        .career-path {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .career-path:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .career-icon {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2.5rem;
+            color: white;
+        }
+        
+        .ai-concept {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0e7ff 100%);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid #6366f1;
+        }
+        
+        .neural-network {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .neural-layer {
+            text-align: center;
+        }
+        
+        .neuron {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #6366f1;
+            margin: 5px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="fas fa-shield-alt text-primary me-2"></i>
+                <strong>Zytrex</strong>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cybersecurity-training.html">Cybersecurity Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="java-training.html">Java Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="python-training.html">Python Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="linux-training.html">Linux Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">AI Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="training-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8" data-aos="fade-right">
+                    <h1 class="display-4 fw-bold mb-4">Artificial Intelligence Training</h1>
+                    <p class="lead mb-4">
+                        Master Artificial Intelligence and Machine Learning from fundamentals to advanced applications. 
+                        Build intelligent systems and launch your career as an AI engineer.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <button class="btn btn-light btn-lg" onclick="showEnrollmentModal('AI Training')">
+                            <i class="fas fa-graduation-cap me-2"></i>Enroll Now
+                        </button>
+                        <a href="#curriculum" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-book me-2"></i>View Curriculum
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-left">
+                    <div class="text-center">
+                        <i class="fas fa-brain text-white display-1"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Modules -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">AI Training Modules</h2>
+                <p class="lead text-muted">Comprehensive curriculum covering all aspects of Artificial Intelligence</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="module-card">
+                        <div class="module-icon ai-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h4>Module 1: AI Fundamentals</h4>
+                        <p class="text-muted mb-3">Build a strong foundation in Artificial Intelligence concepts and machine learning basics.</p>
+                        <ul class="list-unstyled mb-3">
+                            <li><i class="fas fa-check text-success me-2"></i>Introduction to AI & ML</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Types of Machine Learning</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Mathematical Foundations</li>
+                            <li><i class="fas fa-check text-success me-2"></i>AI Ethics & Bias</li>
+                        </ul>
+                        <div class="ai-concept">
+                            <h6>Key Concept: Supervised Learning</h6>
+                            <p>Learning from labeled data to make predictions on new, unseen data.</p>
+                        </div>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Machine Learning</span>
+                            <span class="tech-badge">Statistics</span>
+                            <span class="tech-badge">Linear Algebra</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-primary text-white">4 Weeks</span>
+                            <span class="badge bg-success">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="module-card">
+                        <div class="module-icon ai-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>Module 2: Machine Learning</h4>
+                        <p class="text-muted mb-3">Master classical machine learning algorithms and techniques.</p>
+                        <ul class="list-unstyled mb-3">
+                            <li><i class="fas fa-check text-success me-2"></i>Regression Algorithms</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Classification Techniques</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Clustering Methods</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Dimensionality Reduction</li>
+                        </ul>
+                        <div class="code-example">
+# Linear Regression example
+from sklearn.linear_model import LinearRegression
+import numpy as np
+
+X = np.array([[1], [2], [3], [4], [5]])
+y = np.array([2, 4, 6, 8, 10])
+
+model = LinearRegression()
+model.fit(X, y)
+                        </div>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Scikit-learn</span>
+                            <span class="tech-badge">Pandas</span>
+                            <span class="tech-badge">NumPy</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-primary text-white">5 Weeks</span>
+                            <span class="badge bg-warning">Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="module-card">
+                        <div class="module-icon ai-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <h4>Module 3: Deep Learning</h4>
+                        <p class="text-muted mb-3">Learn neural networks and deep learning frameworks for advanced AI applications.</p>
+                        <ul class="list-unstyled mb-3">
+                            <li><i class="fas fa-check text-success me-2"></i>Neural Network Basics</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Convolutional Neural Networks</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Recurrent Neural Networks</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Transfer Learning</li>
+                        </ul>
+                        <div class="neural-network">
+                            <div class="neural-layer">
+                                <div class="neuron">I</div>
+                                <div class="neuron">I</div>
+                                <div class="neuron">I</div>
+                            </div>
+                            <div class="neural-layer">
+                                <div class="neuron">H</div>
+                                <div class="neuron">H</div>
+                                <div class="neuron">H</div>
+                                <div class="neuron">H</div>
+                            </div>
+                            <div class="neural-layer">
+                                <div class="neuron">O</div>
+                                <div class="neuron">O</div>
+                            </div>
+                        </div>
+                        <div class="tech-stack">
+                            <span class="tech-badge">TensorFlow</span>
+                            <span class="tech-badge">Keras</span>
+                            <span class="tech-badge">PyTorch</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-primary text-white">6 Weeks</span>
+                            <span class="badge bg-warning">Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="module-card">
+                        <div class="module-icon ai-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h4>Module 4: Advanced AI Applications</h4>
+                        <p class="text-muted mb-3">Explore cutting-edge AI applications including NLP, computer vision, and reinforcement learning.</p>
+                        <ul class="list-unstyled mb-3">
+                            <li><i class="fas fa-check text-success me-2"></i>Natural Language Processing</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Computer Vision</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Reinforcement Learning</li>
+                            <li><i class="fas fa-check text-success me-2"></i>AI Deployment & MLOps</li>
+                        </ul>
+                        <div class="code-example">
+# NLP example with transformers
+from transformers import pipeline
+
+classifier = pipeline("sentiment-analysis")
+result = classifier("I love AI training!")
+print(result)  # [{'label': 'POSITIVE', 'score': 0.99}]
+                        </div>
+                        <div class="tech-stack">
+                            <span class="tech-badge">NLP</span>
+                            <span class="tech-badge">OpenCV</span>
+                            <span class="tech-badge">MLOps</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-primary text-white">6 Weeks</span>
+                            <span class="badge bg-danger">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Hands-on AI Projects</h2>
+                <p class="lead text-muted">Build real-world AI applications to master machine learning</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="project-card">
+                        <h4><i class="fas fa-home text-primary me-2"></i>House Price Prediction</h4>
+                        <p class="text-muted">Build a machine learning model to predict house prices based on features.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Data Preprocessing</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Feature Engineering</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Model Training & Evaluation</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Deployment as Web API</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="project-card">
+                        <h4><i class="fas fa-envelope text-primary me-2"></i>Email Spam Classifier</h4>
+                        <p class="text-muted">Create a classification system to identify spam emails automatically.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Text Preprocessing</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Feature Extraction</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Model Comparison</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Performance Metrics</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="project-card">
+                        <h4><i class="fas fa-car text-primary me-2"></i>Object Detection System</h4>
+                        <p class="text-muted">Develop a computer vision system to detect and classify objects in images.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Image Preprocessing</li>
+                            <li><i class="fas fa-check text-success me-2"></i>CNN Architecture Design</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Training Pipeline</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Real-time Detection</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="project-card">
+                        <h4><i class="fas fa-comments text-primary me-2"></i>Chatbot Development</h4>
+                        <p class="text-muted">Build an intelligent chatbot using natural language processing techniques.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Intent Recognition</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Dialogue Management</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Integration with APIs</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Web Interface</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Paths -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Career Paths</h2>
+                <p class="lead text-muted">Where your AI skills can take you</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up">
+                    <div class="career-path">
+                        <div class="career-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h5>ML Engineer</h5>
+                        <p class="text-muted">Design and implement machine learning systems</p>
+                        <p class="fw-bold">$90K - $160K</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="career-path">
+                        <div class="career-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h5>AI Researcher</h5>
+                        <p class="text-muted">Research and develop new AI algorithms</p>
+                        <p class="fw-bold">$100K - $200K</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="career-path">
+                        <div class="career-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h5>Data Scientist</h5>
+                        <p class="text-muted">Analyze data and build predictive models</p>
+                        <p class="fw-bold">$85K - $150K</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="career-path">
+                        <div class="career-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <h5>AI Consultant</h5>
+                        <p class="text-muted">Advise companies on AI implementation</p>
+                        <p class="fw-bold">$95K - $180K</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Tools & Frameworks -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">AI Tools & Frameworks</h2>
+                <p class="lead text-muted">Master industry-standard AI tools and frameworks</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up">
+                    <div class="text-center p-4 bg-white rounded shadow">
+                        <i class="fab fa-python display-4 text-primary mb-3"></i>
+                        <h5>Python</h5>
+                        <p class="text-muted">Primary language for AI development</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-center p-4 bg-white rounded shadow">
+                        <i class="fas fa-brain display-4 text-warning mb-3"></i>
+                        <h5>TensorFlow</h5>
+                        <p class="text-muted">Deep learning framework by Google</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-center p-4 bg-white rounded shadow">
+                        <i class="fas fa-fire display-4 text-danger mb-3"></i>
+                        <h5>PyTorch</h5>
+                        <p class="text-muted">Deep learning framework by Meta</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-center p-4 bg-white rounded shadow">
+                        <i class="fas fa-chart-line display-4 text-info mb-3"></i>
+                        <h5>Scikit-learn</h5>
+                        <p class="text-muted">Machine learning library</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container text-center">
+            <div class="row">
+                <div class="col-lg-8 mx-auto" data-aos="fade-up">
+                    <h2 class="display-5 fw-bold mb-4">Start Your AI Journey!</h2>
+                    <p class="lead mb-4">
+                        Join our comprehensive AI training program and become an expert in Artificial Intelligence.
+                    </p>
+                    <div class="d-flex gap-3 justify-content-center flex-wrap">
+                        <button class="btn btn-light btn-lg" onclick="showEnrollmentModal('AI Training')">
+                            <i class="fas fa-rocket me-2"></i>Start Learning Today
+                        </button>
+                        <a href="../index.html#contact" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-phone me-2"></i>Talk to an Advisor
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Zytrex. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/main.js"></script>
+    
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+        
+        // Enrollment modal function
+        function showEnrollmentModal(courseName) {
+            const modal = document.createElement('div');
+            modal.className = 'modal fade';
+            modal.innerHTML = `
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header bg-primary text-white">
+                            <h5 class="modal-title">Enroll in ${courseName}</h5>
+                            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <form id="enrollmentForm">
+                                <div class="mb-3">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Phone</label>
+                                    <input type="tel" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Experience Level</label>
+                                    <select class="form-control" required>
+                                        <option value="">Select Level</option>
+                                        <option value="beginner">Beginner</option>
+                                        <option value="intermediate">Intermediate</option>
+                                        <option value="advanced">Advanced</option>
+                                    </select>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                            <button type="button" class="btn btn-primary" onclick="submitEnrollment('${courseName}')">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            document.body.appendChild(modal);
+            const bsModal = new bootstrap.Modal(modal);
+            bsModal.show();
+            
+            modal.addEventListener('hidden.bs.modal', function() {
+                document.body.removeChild(modal);
+            });
+        }
+        
+        function submitEnrollment(courseName) {
+            const form = document.getElementById('enrollmentForm');
+            const submitBtn = event.target;
+            const originalText = submitBtn.innerHTML;
+            
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return;
+            }
+            
+            submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span> Processing...';
+            submitBtn.disabled = true;
+            
+            setTimeout(function() {
+                submitBtn.innerHTML = '<i class="fas fa-check me-2"></i>Enrolled Successfully!';
+                submitBtn.classList.remove('btn-primary');
+                submitBtn.classList.add('btn-success');
+                
+                setTimeout(function() {
+                    bootstrap.Modal.getInstance(submitBtn.closest('.modal')).hide();
+                }, 2000);
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
